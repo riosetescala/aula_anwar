@@ -1,0 +1,4 @@
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
